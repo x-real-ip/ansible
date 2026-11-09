@@ -7,54 +7,6 @@ shares:
       hosts: []
       mapall_group: ""
       mapall_user: ""
-      maproot_group: wheel
-      maproot_user: root
-      networks: []
-      path: /mnt/ssd/backups
-      ro: false
-      security: []
-    - aliases: []
-      comment: ""
-      enabled: true
-      hosts: []
-      mapall_group: ""
-      mapall_user: ""
-      maproot_group: home
-      maproot_user: coen
-      networks: []
-      path: /mnt/ssd/webdav
-      ro: false
-      security: []
-    - aliases: []
-      comment: ""
-      enabled: true
-      hosts: []
-      mapall_group: ""
-      mapall_user: ""
-      maproot_group: ""
-      maproot_user: ""
-      networks: []
-      path: /mnt/ssd/webdav/paperless-consume
-      ro: false
-      security: []
-    - aliases: []
-      comment: ""
-      enabled: true
-      hosts: []
-      mapall_group: ""
-      mapall_user: ""
-      maproot_group: wheel
-      maproot_user: root
-      networks: []
-      path: /mnt/hdd/containers/k8s/plex-media
-      ro: false
-      security: []
-    - aliases: []
-      comment: ""
-      enabled: true
-      hosts: []
-      mapall_group: ""
-      mapall_user: ""
       maproot_group: ""
       maproot_user: ""
       networks: []
@@ -127,46 +79,10 @@ shares:
       hosts: []
       mapall_group: ""
       mapall_user: ""
-      maproot_group: wheel
-      maproot_user: root
-      networks: []
-      path: /mnt/ssd/containers/k8s/frigate-media
-      ro: false
-      security: []
-    - aliases: []
-      comment: ""
-      enabled: true
-      hosts: []
-      mapall_group: ""
-      mapall_user: ""
-      maproot_group: wheel
-      maproot_user: root
-      networks: []
-      path: /mnt/ssd/containers/k8s/immich-media
-      ro: false
-      security: []
-    - aliases: []
-      comment: ""
-      enabled: true
-      hosts: []
-      mapall_group: ""
-      mapall_user: ""
       maproot_group: ""
       maproot_user: ""
       networks: []
       path: /mnt/ssd/containers/k8s/protonmail-bridge-data
-      ro: false
-      security: []
-    - aliases: []
-      comment: ""
-      enabled: true
-      hosts: []
-      mapall_group: ""
-      mapall_user: ""
-      maproot_group: wheel
-      maproot_user: root
-      networks: []
-      path: /mnt/ssd/containers/k8s/transmission-downloads
       ro: false
       security: []
 
